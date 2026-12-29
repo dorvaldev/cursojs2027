@@ -5,3 +5,10 @@
 ## Curso para aprender el lenguaje de programación JavaScript desde cero y para principiantes
 
 ![](./Images/header.jpg)
+
+# ¡Primer subcurso disponible!
+Lista de apartados:
+
+Basic:
+00-helloworld - disponible
+01-variables - próximamente
